@@ -30,4 +30,26 @@ body {
 
 form {
     border: 1px solid black;
+    padding: 50px;
 }
+
+form h2 {
+    margin-bottom: 30px;
+}
+
+.row1,.row2,.row3 {
+    display: flex;
+    gap: 100px;
+    margin-bottom: 30px;
+}
+
+input {
+    width: 250px;
+}
+
+.fname,.lname,.email,.phone,.password {
+    display: flex;
+    flex-direction: column;
+    /* gap: 4px; */
+}
+

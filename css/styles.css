@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+}
+
+
+body {
+    display: flex;
+    flex-direction: row;
+    background-color: #e9e3de;
+}
+
+.left-side-image {
+    height: 100vh;
+    width: 40vw;
+    background-image: url('../images/purple.jpg');
+    background-size: contain;
+    background-repeat: repeat;
+    /* background-size: 100vh; */
+}
+
+.main {
+    width: 60vw;
+    height: 70vh;
+    padding: 100px;
+}
+
+.headings {
+    margin-bottom: 70px;
+}
+
+form {
+    border: 1px solid black;
+}

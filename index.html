@@ -39,7 +39,7 @@
         </div>
 
 
-        <form action="#">
+        <form action="#" id="sign-up-form">
             <h1 class="patrick-hand-regular">Let's do this!</h1>
 
             <section class="input-fileds">
@@ -48,12 +48,16 @@
 
                     <div class="fname">
                         <label for="fname" display="block">FIRST NAME</label>
-                        <input type="text" name="fname" id="fname">
+                        <input type="text" name="fname" id="fname" required>
+                        <span class="required">required</span>
+                        <span class="state"></span>
                     </div>
 
                     <div class="lname">
                         <label for="lname">LAST NAME</label>
-                        <input type="text" name="lname" id="lname">
+                        <input type="text" name="lname" id="lname" required>
+                        <span class="required">required</span>
+                        <span class="state"></span>
                     </div>
 
                 </div>
@@ -63,12 +67,15 @@
 
                     <div class="email">
                         <label for="email">EMAIL</label>
-                        <input type="email" name="email" id="email">
+                        <input type="email" name="email" id="email" required>
+                        <span class="required">required</span>
+                        <span class="state"></span>
                     </div>
 
                     <div class="phone">
                         <label for="phone">PHONE NUMBER</label>
                         <input type="tel" name="phone" id="phone">
+                        <span class="state"></span>
                     </div>
 
                 </div>
@@ -77,12 +84,18 @@
 
                     <div class="password">
                         <label for="password">PASSWORD</label>
-                        <input type="password" name="password" id="password" maxlength="8">
+                        <input type="password" name="password" id="password" 
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$"
+                        required>
+                        <span class="state"></span>
                     </div>
 
                     <div class="confirm password">
                         <label for="confirm-password">CONFIRM PASSWORD</label>
-                        <input type="password" name="confirm-password" id="confirm-password">
+                        <input type="password" name="confirm-password" id="confirm-password" required
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$"
+                        required>
+                        <span class="state"></span>
                     </div>
 
                 </div>
@@ -92,7 +105,7 @@
 
         <div class="sign-up-section patrick-hand-regular">
 
-            <button>Create Account</button>
+            <button type="submit" form="sign-up-form">Create Account</button>
             <p>Already have an account? <a href="#">Log in</a></p>
 
         </div>

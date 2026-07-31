@@ -23,9 +23,9 @@
 }
 
 .patrick-hand-regular {
-  font-family: "Patrick Hand", cursive;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Patrick Hand", cursive;
+    font-weight: 400;
+    font-style: normal;
 }
 
 
@@ -62,13 +62,14 @@ body {
 }
 
 .odin-logo span {
-    font-family: 'Norse','Times New Roman', Times, serif;
+    font-family: 'Norse', 'Times New Roman', Times, serif;
     align-self: center;
     font-size: 50px;
     color: #a250ba;
 }
 
-.credits, .credits a {
+.credits,
+.credits a {
     margin-top: auto;
     color: rgb(140, 134, 134);
     font-size: 0.9rem;
@@ -101,20 +102,22 @@ form h1 {
     margin-bottom: 30px;
 }
 
-.row1,.row2,.row3 {
+.row1,
+.row2,
+.row3 {
     display: flex;
     gap: 100px;
     margin-bottom: 30px;
 }
 
-input {
-    width: 200px;
-}
-
-.fname,.lname,.email,.phone,.password {
+.fname,
+.lname,
+.email,
+.phone,
+.password {
     display: flex;
     flex-direction: column;
-    /* gap: 4px; */
+    position: relative;
 }
 
 button {
@@ -139,3 +142,47 @@ button {
 
 }
 
+input {
+    width: 200px;
+    border: 1px solid #9b62ac;
+}
+
+input:focus {
+    background-color: #eeeeee;
+    outline: none;
+}
+
+input:required+.required {
+    font-size: 0.6rem;
+    position: absolute;
+    color: white;
+    background-color: #9b62ac;
+    padding: 2px 8px;
+    top: 4px;
+    right: 0px;
+    border-radius: 2px 2px 0 0;
+}
+
+input:user-valid {
+    border-color: green;
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
+input:user-valid~.state::after {
+    content: "✓";
+    color: green;
+    position: absolute;
+    right: -19px;
+    top: 16px;
+}
+
+input:user-invalid~.state::after {
+    content: "✖";
+    color: red;
+    position: absolute;
+    right: -19px;
+    top: 18px;
+}

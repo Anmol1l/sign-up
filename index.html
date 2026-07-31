@@ -74,7 +74,9 @@
 
                     <div class="phone">
                         <label for="phone">PHONE NUMBER</label>
-                        <input type="tel" name="phone" id="phone">
+                        <input type="tel" name="phone" id="phone"
+                        pattern="^(?:\+91|91)?[6-9]\d{9}$"
+                        title="Enter a valid Indian Phone Number">
                         <span class="state"></span>
                     </div>
 
@@ -85,15 +87,16 @@
                     <div class="password">
                         <label for="password">PASSWORD</label>
                         <input type="password" name="password" id="password" 
-                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$"
-                        required>
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$"
+                        required
+                        title="Use 8+ characters with uppercase, lowercase, number, and special character.">
                         <span class="state"></span>
                     </div>
 
                     <div class="confirm password">
                         <label for="confirm-password">CONFIRM PASSWORD</label>
                         <input type="password" name="confirm-password" id="confirm-password" required
-                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$"
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$"
                         required>
                         <span class="state"></span>
                     </div>

@@ -1,3 +1,23 @@
+@font-face {
+    font-family: 'Patrick Hand';
+    src: url(../fonts/PatrickHand-Regular.woff2) format('woff2'),
+        url('../fonts/PatrickHand-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+@font-face {
+    font-family: 'Norse';
+    src: url('../fonts/Norse-Bold.woff2') format('woff2'),
+        url('../fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
 * {
     margin: 0;
 }
@@ -18,17 +38,22 @@ body {
 }
 
 .left-side-image {
-    height: 110vh;
+    height: 100vh;
     width: 40vw;
     background-image: url('../images/purple.jpg');
     background-size: contain;
     background-repeat: repeat;
     box-shadow: -10px 0px 8px -5px rgba(128, 128, 128, 0.37) inset;
+    display: flex;
+    flex-direction: column;
 }
 
 .odin-logo {
     display: flex;
     justify-content: space-evenly;
+    background-color: rgba(0, 0, 0, 0.133);
+    margin-top: 15px;
+    padding: 10px 0px;
 }
 
 .left-side-image img {
@@ -37,14 +62,22 @@ body {
 }
 
 .odin-logo span {
+    font-family: 'Norse','Times New Roman', Times, serif;
     align-self: center;
-    font-size: 25px;
+    font-size: 50px;
+    color: #a250ba;
+}
+
+.credits, .credits a {
+    margin-top: auto;
+    color: rgb(140, 134, 134);
+    font-size: 0.9rem;
 }
 
 
 .main {
     width: 60vw;
-    height: 90vh;
+    height: 80vh;
     padding: 100px;
     padding-bottom: 0px;
 }
@@ -99,7 +132,7 @@ button {
     font-size: large;
 }
 
-a {
+.sign-up-section a {
     color: #b55dd0;
     font-weight: bold;
     text-decoration: none;

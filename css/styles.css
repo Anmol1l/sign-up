@@ -28,6 +28,11 @@
     font-style: normal;
 }
 
+::selection {
+    background-color: #af60c7e5;
+    color: white;
+}
+
 
 
 body {

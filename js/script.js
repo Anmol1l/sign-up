@@ -119,3 +119,16 @@ password.addEventListener('focus', (event) => {
 password.addEventListener('blur', (event) => {
     passCheck.style.display = "none";
 })
+
+const confirmPassword = document.querySelector('#confirm-password');
+
+confirmPassword.addEventListener('blur', (event) => {
+    const passwordValue = password.value;
+    const input = event.target.value;
+
+    if(input != passwordValue) {
+        confirmPassword.setCustomValidity("Passwords do not match");
+    } else if (input == passwordValue){
+        confirmPassword.setCustomValidity("")
+    }
+})

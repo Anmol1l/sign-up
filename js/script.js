@@ -64,3 +64,58 @@ function showPhoneError() {
     }
     phoneError.className = "error active";
 }
+
+const password = document.querySelector('#password');
+const passCheck = document.querySelector('.password-check');
+const length = document.querySelector('#length');
+const uppercase = document.querySelector('#uppercase');
+const lowercase = document.querySelector('#lowercase');
+const number = document.querySelector('#number');
+const char = document.querySelector('#char');
+
+password.addEventListener('input', (event) => {
+    const input = event.target;
+
+    const uppercaseRegex = /[A-Z]/;
+    const lowercaseRegex = /[a-z]/;
+    const numberRegex = /\d/;
+    const specialCharRegex = /[^a-zA-Z0-9 ]/;
+
+    if(input.value.length > 8) {
+        length.style.color = "green";
+    } else if(input.value.length < 8) {
+        length.style.color = "red";
+    }
+
+    if(uppercaseRegex.test(input.value)) {
+        uppercase.style.color = "green"
+    } else {
+        uppercase.style.color = "red"
+    }
+
+    if(lowercaseRegex.test(input.value)) {
+        lowercase.style.color = "green";
+    } else {
+        lowercase.style.color = "red";
+    }
+
+    if(numberRegex.test(input.value)) {
+        number.style.color = "green";
+    } else {
+        number.style.color = "red";
+    }
+
+    if(specialCharRegex.test(input.value)) {
+        char.style.color = "green";
+    } else {
+        char.style.color = "red";
+    }
+})
+
+password.addEventListener('focus', (event) => {
+    passCheck.style.display = "block";
+})
+
+password.addEventListener('blur', (event) => {
+    passCheck.style.display = "none";
+})

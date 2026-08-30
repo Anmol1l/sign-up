@@ -22,7 +22,9 @@
         </div>
 
         <p class="credits">
-            Photo from: <a href="https://unsplash.com/">UNSPLASH</a> Credits: <a href="https://unsplash.com/photos/delicate-purple-floral-pattern-on-a-cream-background-R1cG99qT7Ps">Museum of New Zealand Te Papa Tongarewa</a>
+            Photo from: <a href="https://unsplash.com/">UNSPLASH</a> Credits: <a
+                href="https://unsplash.com/photos/delicate-purple-floral-pattern-on-a-cream-background-R1cG99qT7Ps">Museum
+                of New Zealand Te Papa Tongarewa</a>
         </p>
 
     </section>
@@ -76,9 +78,8 @@
 
                     <div class="phone">
                         <label for="phone">PHONE NUMBER</label>
-                        <input type="tel" name="phone" id="phone"
-                        pattern="^(?:\+91 ?|91)?[6-9]\d{9}$"
-                        title="Enter a valid Indian Phone Number" placeholder="optional">
+                        <input type="tel" name="phone" id="phone" pattern="^(?:\+91 ?|91)?[6-9]\d{9}$"
+                            title="Enter a valid Indian Phone Number" placeholder="optional">
                         <span class="state"></span>
                         <span class="error"></span>
                     </div>
@@ -89,21 +90,31 @@
 
                     <div class="password">
                         <label for="password">PASSWORD</label>
-                        <input type="password" name="password" id="password" 
-                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$"
-                        required
-                        title="Use 8+ characters with uppercase, lowercase, number, and special character.">
+                        <input type="password" name="password" id="password"
+                            pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$" required
+                            title="Use 8+ characters with uppercase, lowercase, number, and special character.">
                         <span class="state"></span>
                     </div>
 
                     <div class="confirm password">
                         <label for="confirm-password">CONFIRM PASSWORD</label>
                         <input type="password" name="confirm-password" id="confirm-password" required
-                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$"
-                        required>
+                            pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z\d]).{8,}$" required>
                         <span class="state"></span>
                     </div>
 
+                </div>
+
+                <div class="row4">
+                    <div class="password-check">
+                        <ul>
+                            <li id="length">8+ characters</li>
+                            <li id="uppercase">1 Uppercase</li>
+                            <li id="lowercase">1 Lowercase</li>
+                            <li id="number">1 Number</li>
+                            <li id="char">1 Special Character</li>
+                        </ul>
+                    </div>
                 </div>
 
             </section>

@@ -204,3 +204,13 @@ input:user-invalid~.state::after {
 .active {
     padding: 2px;
 }
+
+.password-check {
+    display: none;
+}
+
+.password-check ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}

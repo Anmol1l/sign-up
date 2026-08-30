@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
+    <script src="js/script.js" defer></script>
 </head>
 
 <body>
@@ -70,14 +71,16 @@
                         <input type="email" name="email" id="email" required>
                         <span class="required">required</span>
                         <span class="state"></span>
+                        <span class="error"></span>
                     </div>
 
                     <div class="phone">
                         <label for="phone">PHONE NUMBER</label>
                         <input type="tel" name="phone" id="phone"
-                        pattern="^(?:\+91|91)?[6-9]\d{9}$"
-                        title="Enter a valid Indian Phone Number">
+                        pattern="^(?:\+91 ?|91)?[6-9]\d{9}$"
+                        title="Enter a valid Indian Phone Number" placeholder="optional">
                         <span class="state"></span>
+                        <span class="error"></span>
                     </div>
 
                 </div>

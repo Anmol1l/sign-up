@@ -44,7 +44,7 @@ body {
 
 .left-side-image {
     height: 100vh;
-    width: 40vw;
+    width: 30vw;
     background-image: url('../images/purple.jpg');
     background-size: contain;
     background-repeat: repeat;
@@ -190,4 +190,17 @@ input:user-invalid~.state::after {
     position: absolute;
     right: -19px;
     top: 18px;
+}
+
+.error {
+    width: 206px;
+    color: white;
+    background-color: #e74b4b;
+    font-size: 80%;
+    border-radius: 0 0 5px 5px;
+    box-sizing: border-box;
+}
+
+.active {
+    padding: 2px;
 }
